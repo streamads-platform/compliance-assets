@@ -1,0 +1,24 @@
+{
+    "disclosures": [
+        {
+            "identifier": "strm_key",
+            "type": "cookie",
+            "maxAgeSeconds": 1209600,
+            "cookieRefresh": true,
+            "domain": ".streamads.media",
+            "purposes": [1, 2, 3, 4, 7]
+        },
+        {
+            "identifier": "strm_red",
+            "type": "cookie",
+            "maxAgeSeconds": 1209600,
+            "cookieRefresh": true,
+            "domain": ".streamads.media",
+            "purposes": [1, 2, 3, 4, 7]
+        }
+    ],
+    "domains": [
+        { "domain": "*.streamads.media" }
+    ],
+    "sdks": []
+}
