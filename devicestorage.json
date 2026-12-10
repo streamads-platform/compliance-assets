@@ -5,7 +5,7 @@
             "type": "cookie",
             "maxAgeSeconds": 1209600,
             "cookieRefresh": true,
-            "domain": ".streamads.media",
+            "domain": "*.streamads.media",
             "purposes": [1, 2, 3, 4, 7]
         },
         {
@@ -13,7 +13,7 @@
             "type": "cookie",
             "maxAgeSeconds": 1209600,
             "cookieRefresh": true,
-            "domain": ".streamads.media",
+            "domain": "*.streamads.media",
             "purposes": [1, 2, 3, 4, 7]
         }
     ],
